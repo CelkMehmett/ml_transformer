@@ -1,0 +1,20 @@
+name: ml_transformer
+description: |
+  Lightweight, modular and extensible machine learning and neural network library for Dart.
+version: 1.0.0
+homepage: https://github.com/CelkMehmett/ml_transformer
+repository: https://github.com/CelkMehmett/ml_transformer
+issue_tracker: https://github.com/CelkMehmett/ml_transformer/issues
+license: MIT
+keywords:
+  - machine learning
+  - neural network
+  - transformer
+  - dart
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  ffi: ^2.0.1
+dev_dependencies:
+  test: ^1.24.0
+  lints: ^5.0.0
